@@ -11,6 +11,8 @@ General
 * Simplify 'game engine' by attaching traits to objects and terrain (e.g. left-passable, top-passable, ..., blocks-movement, ...)
 * reset button
 * undo button
+* styling of designer
+* touch controls for mobile gameplay
 
 Specifically puzzle features
  * ladders for multiple floors (what should be done to support partial reset for a specific floor to prevent losing states)
