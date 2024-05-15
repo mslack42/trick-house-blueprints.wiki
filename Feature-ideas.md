@@ -13,6 +13,10 @@ General
 * undo button
 * styling of designer
 * touch controls for mobile gameplay
+* Accessibility (via shadcn) and form improvements
+* Validation etc.
+* Mobile support
+* styling around the tiles and graphics of the game (engine)
 
 Specifically puzzle features
  * ladders for multiple floors (what should be done to support partial reset for a specific floor to prevent losing states)
